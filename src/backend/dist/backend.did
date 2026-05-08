@@ -1,0 +1,38 @@
+type Stats = 
+ record {
+   icmpCount: nat;
+   packetsPerSec: float64;
+   tcpCount: nat;
+   topTalkers: vec record {
+                     text;
+                     nat;
+                   };
+   totalPackets: nat;
+   udpCount: nat;
+ };
+type Packet = 
+ record {
+   dstIp: text;
+   dstPort: nat;
+   id: nat;
+   payload: text;
+   protocol: text;
+   srcIp: text;
+   srcPort: nat;
+   timestamp: int;
+ };
+type Anomaly = 
+ record {
+   count: nat;
+   ip: text;
+   message: text;
+   windowStart: int;
+ };
+service : {
+  clearPackets: () -> ();
+  generatePackets: (count: nat) -> (nat);
+  getAnomalies: () -> (vec Anomaly) query;
+  getPackets: (limit: nat, offset: nat, protocol: opt text, srcIp: opt text,
+   port: opt nat) -> (vec Packet) query;
+  getStats: () -> (Stats) query;
+}

@@ -1,0 +1,30 @@
+// Version: 1.0.0
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+type Packet__734768220 =
+  {
+    dstIp : Text;
+    dstPort : Nat;
+    id : Nat;
+    payload : Text;
+    protocol : Text;
+    srcIp : Text;
+    srcPort : Nat;
+    timestamp : Int
+  };
+actor {
+  stable FLOOD_IP : Text;
+  stable MAX_PACKETS : Nat;
+  stable var _nextIdVal : Nat;
+  stable var _rngSeedVal : Nat;
+  stable var _sessionStartVal : Int;
+  stable nextId : {var val : Nat};
+  stable packets :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Packet__734768220]];
+      var elementIndex : Nat__490723111
+    };
+  stable rngSeed : {var val : Nat};
+  stable sessionStart : {var val : Int}
+};

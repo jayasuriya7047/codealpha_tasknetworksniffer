@@ -1,0 +1,23 @@
+{
+  "overview": "A professional cybersecurity-themed Network Traffic Monitor dashboard that simulates real-time packet capture. Features live packet feeds with TCP/UDP/ICMP color coding, protocol/IP/port filtering, protocol distribution charts, top talkers ranking, anomaly detection alerts, and a dark terminal-style UI.",
+  "features": [
+    "Live simulated packet feed with TCP/UDP/ICMP color coding",
+    "Protocol, IP, and port-based filtering",
+    "Real-time protocol distribution chart",
+    "Top talkers panel showing busiest source IPs",
+    "Anomaly detection alerts for packet flood detection",
+    "Terminal-style dark cybersecurity UI",
+    "Packet statistics (total, rate, elapsed time)",
+    "Auto-scrolling packet log viewer"
+  ],
+  "category": "tools-utilities",
+  "tags": [
+    "network",
+    "cybersecurity",
+    "monitoring",
+    "dashboard",
+    "packet-sniffer",
+    "dark-theme"
+  ],
+  "last_updated": "2026-05-06T18:56:34.873Z"
+}
